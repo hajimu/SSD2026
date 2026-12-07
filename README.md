@@ -36,6 +36,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Hello! Enjoying Software Systems Development at NAIST — happy contributing!
   * Bonjour! I'm Theo.
   * Hello! I'm Alex!
+  * Clean design starts with clear models — happy coding at NAIST!
   * Thy strength befits a crown.
   * Hello from Nara! I'm Busra, happy to contribute to SSD2026!
   * *In life, unlike chess, the game continues after checkmate
