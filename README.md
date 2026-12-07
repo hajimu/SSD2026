@@ -12,7 +12,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Goede Morgen! I'm Mila!
   * Hi this is Hajimu!
   * Hello! I'm Yutaro!
-
+  * Bonjour ! This is Abou ! Happy to contribute!
   * Hello! This is Thomas!
   * Enjoy coding!
  
