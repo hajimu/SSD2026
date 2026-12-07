@@ -37,6 +37,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Bonjour! I'm Theo.
   * Hello! I'm Alex!
   * Thy strength befits a crown.
+  * In life, unlike chess, the game continues after checkmate
 * bottom:
 Add nothing below after
 ####
