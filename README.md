@@ -40,7 +40,8 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Thy strength befits a crown.
   * Hello from Nara! I'm Busra, happy to contribute to SSD2026!
   * In life, unlike chess, the game continues after checkmate
-  * I am Geo 
+  * I am Geo
+  * Good morning, I am happy to be here
 * bottom:
 Add nothing below after
 ####
