@@ -47,6 +47,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Hello I am KHINE ZAR THWE(Yona) from Myanmar!
   * Hi, I'm Sacha !
   * Tough times never last, tough people do!
+  * Hi, I’m Hachiware. Nantokanare〜！
 * bottom:
 Add nothing below after
 ####
