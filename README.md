@@ -52,6 +52,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Hello from my SSD2026 branch!
   * Hi, I'm Haruhiko
   * Hi, I'm Yanzhao from NAIST! Modeling first, coding next.
+  * Greetings from Nara, excited to learn about git.
 * bottom:
 Add nothing below after
 ####
