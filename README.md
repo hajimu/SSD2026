@@ -53,6 +53,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Hi, I'm Haruhiko
   * Hi, I'm Yanzhao from NAIST! Modeling first, coding next.
   * Greetings from Nara, excited to learn about git.
+  * Sawasdee krub from Nara! I'm Chaiyawut from Thailand.
 * bottom:
 Add nothing below after
 ####
