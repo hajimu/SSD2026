@@ -52,6 +52,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Hi, I’m Hachiware. Nantokanare〜！
   * Hi, I'm Jacob! Merry Christmas to everyone~
   * Hello from my SSD2026 branch!
+  * Did you know that *Kirby's Dream Land* was once called *Twinkle☆Popo*?
   * Hi, I'm Haruhiko
   * Hi, I'm Yanzhao from NAIST! Modeling first, coding next.
   * Greetings from Nara, excited to learn about git.
