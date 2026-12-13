@@ -64,6 +64,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * This is DEEPSTATE. Have a good day~
   * Hi, I'm Tomohiro!
   * Hi this is JIARUI FAN!
+  * Konnichiwa! I am Ryotaro!
 * bottom:
 Add nothing below after
 ####
