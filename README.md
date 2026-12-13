@@ -10,6 +10,7 @@ This is a microrepository to excecise pull request in github (2026ver)
 * top:
 
   * Goede Morgen! I'm Mila!
+  * Hello! I'm Koki. Happy to learn Git together!
   * Hi this is Hajimu!
   * Hello! I'm Yutaro!
   * Bonjour ! This is Abou ! Happy to contribute!
@@ -71,6 +72,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Hey! My name is Amy
   * Hi, this is Liu
   * I just preordered a Christmas ice cream cake from Baskin-Robbins!
+  * やっほー I'm Mori
 
 * bottom:
 Add nothing below after
