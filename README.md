@@ -75,6 +75,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * I just preordered a Christmas ice cream cake from Baskin-Robbins!
   * やっほー I'm Mori
   * Hello from Nara! Happy to learn Git and GitHub together.
+  * Across the Great Wall we can reach every corner in the world.
 
 * bottom:
 Add nothing below after
