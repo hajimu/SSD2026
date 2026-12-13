@@ -13,6 +13,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Hello! I'm Koki. Happy to learn Git together!
   * Hi this is Hajimu!
   * Hello! I'm Yutaro!
+  * Konnnitiha! Watashinonamaeha?:)
   * Bonjour ! This is Abou ! Happy to contribute!
   * Hello! This is Thomas!
   * Enjoy coding!
