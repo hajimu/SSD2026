@@ -68,6 +68,8 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Konnichiwa! I am Ryotaro!
   * Hi, I'm Zeki！
   * It's too cold today...
+  * Hey! My name is Amy
+
 * bottom:
 Add nothing below after
 ####
