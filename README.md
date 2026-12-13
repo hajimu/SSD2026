@@ -79,6 +79,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Across the Great Wall we can reach every corner in the world.
   * Bonjour! I am creating a pull request for Mini Report-4!
   * Hello, I'm Zhang.
+  * Hi, I will finish this assignment soon.
 
 * bottom:
 Add nothing below after
