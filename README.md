@@ -7,8 +7,6 @@ This is a microrepository to excecise pull request in github (2026ver)
 
 ## put your lines between top and bottom lines
 
-* Bonjour! I am creating a pull request for Mini Report-4!
-
 * top:
 
   * Goede Morgen! I'm Mila!
