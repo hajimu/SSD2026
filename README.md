@@ -71,6 +71,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * It's too cold today...
   * Hey! My name is Amy
   * Hi, this is Liu
+  * やっほー I'm Mori
 
 * bottom:
 Add nothing below after
