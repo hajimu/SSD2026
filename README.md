@@ -80,6 +80,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Bonjour! I am creating a pull request for Mini Report-4!
   * Hello, I'm Zhang.
   * Hi, I will finish this assignment soon.
+  * Hello from NAIST! I am practicing how to contribute to a shared repository.
 
 * bottom:
 Add nothing below after
